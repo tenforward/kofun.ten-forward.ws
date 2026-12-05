@@ -19,3 +19,7 @@ image:
   資料を詳細に当たって訪問し、レポートを書かれている印象
 * [大和國古墳墓取調室](http://obito1.web.fc2.com/)  
   こちらもすごい網羅性
+* [大和の古墳探索](https://narasakurai.jimdofree.com/)  
+  動画（YouTube）とセットで古墳情報が公開されていて有益!!
+* [ぺんの古墳探訪記](https://pennihonshi.blog.fc2.com/)  
+  こちらも全国幅広く、かなりアクセスが難しい古墳まで紹介されていてすごいです
